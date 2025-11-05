@@ -1,0 +1,4 @@
+ragas
+google-genai
+tqdm
+pydantic

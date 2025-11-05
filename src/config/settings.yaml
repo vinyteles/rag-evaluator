@@ -1,0 +1,4 @@
+evaluation:
+  input_path: '/home/vinicius/data-inova-ai/evaluator/data/qa_dataset_refatored.csv'
+  output_path: '/home/vinicius/data-inova-ai/evaluator/data/qa_eval_dataset.csv'
+  threads_num: 8
